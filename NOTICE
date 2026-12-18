@@ -1,0 +1,12 @@
+zh-tw-simplified-check
+Copyright 2026 郭样鋐 (Fenden Kuo)
+
+本程式的簡體字清單（check_simplified.py 的 SIMPLIFIED_ONLY）有一部分取自
+OpenCC 專案的字表 data/dictionary/STCharacters.txt：
+取其中「簡體與繁體寫法不同、本身不是任何繁體字、在 GB2312 常用字內」的字，
+再人工排除台灣也合法使用的字。只取用字元本身，沒有複製 OpenCC 的程式碼。
+
+OpenCC (Open Chinese Convert)
+https://github.com/BYVoid/OpenCC
+Copyright 2010-2026 Carbo Kuo and contributors（依 OpenCC 原始碼檔頭）
+Licensed under the Apache License, Version 2.0
